@@ -1,0 +1,535 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<title>VipMikroTik — تحميل تطبيق كروت الهوتسبوت للاندرويد</title>
+<meta name="description" content="تحميل VipMikroTik للاندرويد: تدير راوتر MikroTik من الموبايل، تعمل كروت Hotspot بالجملة، تتابع المتصلين، وتطبع الكروت PDF — ومعاها حل لكل مشكلة قابلتنا على الراوتر.">
+<meta property="og:title" content="VipMikroTik — تحميل">
+<meta property="og:description" content="تطبيق اندرويد لإدارة راوتر MikroTik وإنشاء كروت الهوتسبوت من الموبايل.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23130d22'/%3E%3Crect x='14' y='18' width='36' height='12' rx='4' fill='none' stroke='%23a855f7' stroke-width='4'/%3E%3Crect x='14' y='34' width='36' height='12' rx='4' fill='none' stroke='%23ffb020' stroke-width='4'/%3E%3C/svg%3E">
+<style>
+  :root{
+    --bg:#07040d; --bg2:#0b0716; --card:#130d22; --card2:#181129; --card3:#1f1735;
+    --line:rgba(255,255,255,.075); --line2:rgba(255,255,255,.14);
+    --text:#f3edff; --muted:#c9bfe0; --dim:#958ab3;
+    --accent:#ffb020; --accent2:#ff4d6d; --accent3:#a855f7; --ok:#37d67a;
+    --font:"Cairo","Tajawal","Segoe UI",Tahoma,Arial,sans-serif;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--bg);color:var(--text);font-family:var(--font);line-height:1.75;-webkit-font-smoothing:antialiased}
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+  header{position:sticky;top:0;z-index:20;background:rgba(7,4,13,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+  .nav{display:flex;align-items:center;gap:22px;height:66px}
+  .brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:19px;letter-spacing:.2px}
+  .brand svg{width:30px;height:30px}
+  .brand b{color:var(--accent)}
+  .nav .links{display:flex;gap:18px;margin-inline-start:auto;font-size:15px;color:var(--muted)}
+  .nav .links a:hover{color:var(--text)}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;
+    background:linear-gradient(100deg,#ffb020,#ffd27d);color:#1a0a00;font-weight:900;border:0;border-radius:12px;
+    padding:12px 22px;font-size:16px;cursor:pointer;font-family:inherit;box-shadow:0 14px 38px rgba(255,176,32,.32);
+    transition:transform .18s,box-shadow .18s}
+  .btn:hover{transform:translateY(-2px);box-shadow:0 20px 46px rgba(255,176,32,.45)}
+  .btn.ghost{background:rgba(255,255,255,.055);color:var(--text);border:1px solid var(--line2);box-shadow:none}
+  .btn.ghost:hover{background:rgba(255,255,255,.1)}
+  .nav .btn{padding:9px 18px;font-size:15px}
+  @media(max-width:860px){.nav .links{display:none}}
+  .hero{padding:64px 0 26px;background:
+    radial-gradient(900px 420px at 78% -10%, rgba(255,176,32,.14), transparent 60%),
+    radial-gradient(700px 380px at 12% 0%, rgba(168,85,247,.14), transparent 60%)}
+  .hero-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:40px;align-items:center}
+  @media(max-width:860px){.hero-grid{grid-template-columns:1fr;gap:26px}}
+  .pill{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);background:var(--card);
+    color:var(--muted);font-size:13.5px;padding:6px 14px;border-radius:999px;margin-bottom:18px}
+  .pill i{width:8px;height:8px;border-radius:50%;background:var(--ok);display:inline-block}
+  h1{font-size:clamp(30px,4.4vw,50px);line-height:1.25;margin:0 0 14px;font-weight:900;letter-spacing:-.5px}
+  h1 span{color:var(--accent)}
+  .lead{color:var(--muted);font-size:18px;margin:0 0 26px;max-width:46ch}
+  .cta{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+  .meta{color:var(--muted);font-size:14px;margin-top:14px}
+  .hero-card{background:linear-gradient(180deg,var(--card2),var(--card));border:1px solid var(--line);
+    border-radius:20px;padding:26px;text-align:center}
+  .hero-card svg{width:120px;height:120px}
+  .hero-card .name{font-weight:800;font-size:22px;margin-top:8px}
+  .hero-card .ver{color:var(--accent);font-size:14px;letter-spacing:1px}
+  .hero-card .sig{color:var(--dim);font-size:12.5px;margin-top:2px;letter-spacing:.4px}
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;padding:26px 0 10px}
+  @media(max-width:820px){.stats{grid-template-columns:repeat(2,1fr)}}
+  .stat{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;text-align:center}
+  .stat b{display:block;font-size:20px;color:var(--accent)}
+  .stat span{color:var(--muted);font-size:13.5px}
+  section{padding:52px 0;scroll-margin-top:78px}
+  h2{font-size:clamp(23px,3vw,32px);margin:0 0 8px;font-weight:800}
+  .sub{color:var(--muted);margin:0 0 28px;font-size:16px}
+  .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+  @media(max-width:900px){.grid3{grid-template-columns:1fr 1fr}}
+  @media(max-width:620px){.grid3{grid-template-columns:1fr}}
+  .feat{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px}
+  .feat .ico{font-size:22px;margin-bottom:6px}
+  .feat h3{margin:0 0 6px;font-size:17px;font-weight:700}
+  .feat p{margin:0;color:var(--muted);font-size:14.5px}
+  .steps{counter-reset:s;display:grid;gap:12px}
+  .step{display:flex;gap:14px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+  .step:before{counter-increment:s;content:counter(s);flex:0 0 30px;height:30px;border-radius:50%;
+    background:rgba(255,176,32,.14);color:var(--accent);font-weight:800;display:flex;align-items:center;justify-content:center;font-size:14px}
+  .step p{margin:0;font-size:15.5px}
+  .step small{display:block;color:var(--muted);font-size:13.5px;margin-top:3px}
+  code{background:#0b0716;border:1px solid var(--line);border-radius:8px;padding:2px 8px;font-size:13.5px;
+    font-family:"Consolas",ui-monospace,monospace;direction:ltr;display:inline-block}
+  .dl{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  @media(max-width:760px){.dl{grid-template-columns:1fr}}
+  .dlcard{background:linear-gradient(180deg,var(--card2),var(--card));border:1px solid var(--line);border-radius:18px;padding:22px;display:flex;flex-direction:column;gap:8px}
+  .dlcard.pick{border-color:rgba(255,176,32,.45)}
+  .dlcard .tag{align-self:flex-start;font-size:12px;color:#ffd9a0;background:rgba(255,176,32,.08);
+    border:1px solid rgba(255,176,32,.28);border-radius:999px;padding:3px 10px}
+  .dlcard .tag.alt{color:#d9c8ff;background:rgba(168,85,247,.1);border-color:rgba(168,85,247,.3)}
+  .dlcard h3{margin:0;font-size:19px;font-weight:800}
+  .dlcard .fn{direction:ltr;text-align:left;font-family:"Consolas",ui-monospace,monospace;font-size:12.5px;color:var(--dim);word-break:break-all}
+  .dlcard p{margin:0;color:var(--muted);font-size:14.5px}
+  .dlcard .btn{margin-top:6px}
+  .filecard{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;margin-bottom:16px}
+  .filecard .top{display:flex;align-items:center;gap:14px;padding:18px 20px;border-bottom:1px solid var(--line);background:var(--card2)}
+  .filecard .top .fname{font-weight:700;direction:ltr;text-align:left;font-family:"Consolas",ui-monospace,monospace;font-size:15px}
+  .filecard .top .fsize{color:var(--muted);font-size:13.5px}
+  .rows{padding:6px 20px 18px}
+  .row{display:flex;gap:14px;padding:10px 0;border-bottom:1px dashed var(--line);font-size:14.5px;flex-wrap:wrap}
+  .row:last-child{border-bottom:0}
+  .row .k{color:var(--muted);min-width:130px}
+  .row .v{direction:ltr;text-align:left;font-family:"Consolas",ui-monospace,monospace;font-size:13px;word-break:break-all}
+  .hashline{display:flex;gap:10px;align-items:flex-start;flex-wrap:wrap}
+  .copy{background:transparent;border:1px solid var(--line);color:var(--muted);border-radius:8px;padding:4px 10px;font-size:12.5px;cursor:pointer;font-family:inherit;white-space:nowrap}
+  .copy:hover{color:var(--text);border-color:var(--accent)}
+  .fix{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:0;margin-bottom:12px;overflow:hidden}
+  .fix summary{cursor:pointer;list-style:none;padding:16px 20px;font-weight:700;font-size:16px;display:flex;gap:12px;align-items:flex-start}
+  .fix summary::-webkit-details-marker{display:none}
+  .fix summary .n{flex:0 0 26px;height:26px;border-radius:8px;background:rgba(255,77,109,.12);color:#ff8fa3;
+    display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:800}
+  .fix[open] summary{border-bottom:1px solid var(--line)}
+  .fix .body{padding:16px 20px 20px;color:var(--muted);font-size:14.8px}
+  .fix .body p{margin:0 0 10px}
+  .fix .body p:last-child{margin-bottom:0}
+  .fix .body b{color:var(--text)}
+  .fix .body ol{margin:6px 0 0;padding-inline-start:22px}
+  .fix .body li{margin-bottom:6px}
+  .fix .cause{display:block;color:#ffb3c0;font-size:13.5px;margin-bottom:8px}
+  details.simple{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 18px;margin-bottom:10px}
+  details.simple summary{cursor:pointer;font-weight:700;font-size:15.5px;list-style:none}
+  details.simple summary::-webkit-details-marker{display:none}
+  details.simple p{color:var(--muted);margin:10px 0 0;font-size:14.5px}
+  .notice{display:flex;gap:12px;background:rgba(255,176,32,.06);border:1px solid rgba(255,176,32,.22);
+    border-radius:14px;padding:14px 18px;font-size:14.5px;color:#f3edff;margin-top:18px}
+  .notice.warn{background:rgba(255,77,109,.07);border-color:rgba(255,77,109,.28)}
+  footer{border-top:1px solid var(--line);padding:26px 0;color:var(--muted);font-size:13.5px;margin-top:20px}
+  footer .fwrap{display:flex;gap:16px;justify-content:space-between;flex-wrap:wrap;align-items:center}
+  footer .sig{font-weight:800;color:var(--text)}
+  footer .sig b{color:var(--accent)}
+  .toast{position:fixed;bottom:22px;left:50%;transform:translateX(-50%) translateY(20px);opacity:0;
+    background:var(--accent);color:#1a0a00;font-weight:700;padding:10px 18px;border-radius:10px;
+    transition:.25s;pointer-events:none;font-size:14px}
+  .toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="./">
+      <svg viewBox="0 0 64 64" aria-hidden="true">
+        <rect width="64" height="64" rx="14" fill="#130d22"/>
+        <rect x="14" y="18" width="36" height="11" rx="4" fill="none" stroke="#a855f7" stroke-width="4"/>
+        <rect x="14" y="35" width="36" height="11" rx="4" fill="none" stroke="#ffb020" stroke-width="4"/>
+      </svg>
+      <span>By<b>Ahmed</b>Ashry</span>
+    </a>
+    <nav class="links">
+      <a href="#features">بيعمل إيه</a>
+      <a href="#download">التحميل</a>
+      <a href="#install">طريقة التثبيت</a>
+      <a href="#fixes">المشاكل وحلولها</a>
+      <a href="#file">تفاصيل الملف</a>
+    </nav>
+    <a class="btn" href="#download">تحميل</a>
+  </div>
+</header>
+
+<main id="top">
+  <div class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="pill"><i></i> أندرويد 5 وأحدث • إصدار 1.0.0</div>
+        <h1>كروت الهوتسبوت <span>من الموبايل</span>، من غير لابتوب</h1>
+        <p class="lead">
+          VipMikroTik بيدخل على راوتر MikroTik من الموبايل على نفس الشبكة، ويعمل كروت Hotspot بالجملة
+          بمدتها وحجمها، ويوريك المتصلين دلوقتي، ويطلّع الكروت PDF للطباعة أو صورة للواتس.
+        </p>
+        <div class="cta">
+          <a class="btn" href="#download">تحميل VipMikroTik</a>
+          <a class="btn ghost" href="#fixes">المشاكل وحلولها</a>
+        </div>
+        <p class="meta">ملف أندرويد (APK) • 9.1 ميجا • إصدار 1.0.0 • تثبيت فوق النسخة القديمة</p>
+      </div>
+      <div class="hero-card">
+        <svg viewBox="0 0 64 64" aria-hidden="true">
+          <rect width="64" height="64" rx="16" fill="#0b0716"/>
+          <rect x="13" y="17" width="38" height="12" rx="5" fill="none" stroke="#a855f7" stroke-width="4"/>
+          <rect x="13" y="34" width="38" height="12" rx="5" fill="none" stroke="#ffb020" stroke-width="4"/>
+          <circle cx="45" cy="23" r="2.4" fill="#37d67a"/>
+          <circle cx="45" cy="40" r="2.4" fill="#37d67a"/>
+        </svg>
+        <div class="name">VipMikroTik</div>
+        <div class="ver">VERSION 1.0.0</div>
+        <div class="sig">ByAhmedAshry</div>
+      </div>
+    </div>
+    <div class="wrap stats">
+      <div class="stat"><b>1.0.0</b><span>الإصدار</span></div>
+      <div class="stat"><b>9.1 ميجا</b><span>حجم الملف</span></div>
+      <div class="stat"><b>أندرويد 5+</b><span>نظام التشغيل</span></div>
+      <div class="stat"><b>32 / 64 بت</b><span>نوع المعالج</span></div>
+    </div>
+  </div>
+
+  <section id="features">
+    <div class="wrap">
+      <h2>بيعمل إيه</h2>
+      <p class="sub">إدارة الهوتسبوت من الموبايل، على نفس شبكة الراوتر.</p>
+      <div class="grid3">
+        <div class="feat">
+          <div class="ico">🔌</div>
+          <h3>اتصال مباشر بالـAPI</h3>
+          <p>بيدخل على RouterOS API من غير أي برنامج وسيط، ويقرا اسم الراوتر وإصداره وعدد المتصلين.</p>
+        </div>
+        <div class="feat">
+          <div class="ico">🎟️</div>
+          <h3>كروت بالجملة</h3>
+          <p>تعمل من كارت واحد لحد آلاف في مرة واحدة، بأكواد عشوائية 6 أو 8 أو 10 أو 12 رقم، من غير تكرار.</p>
+        </div>
+        <div class="feat">
+          <div class="ico">⏱️</div>
+          <h3>مدة وحجم على الكارت</h3>
+          <p>تختار مدة الكارت وحجمه، فيتكتبوا على المستخدم نفسه في الراوتر (limit-uptime و limit-bytes-total).</p>
+        </div>
+        <div class="feat">
+          <div class="ico">👥</div>
+          <h3>المتصلين دلوقتي</h3>
+          <p>قايمة بكل متصل: الاسم والـIP ومدة الاتصال والتنزيل والرفع، وتقدر تفتح بياناته وتقفل جلسته.</p>
+        </div>
+        <div class="feat">
+          <div class="ico">🖨️</div>
+          <h3>PDF ونسخ ومشاركة</h3>
+          <p>تطلّع الكروت ورقة PDF جاهزة للطباعة، أو تنسخ الأكواد وتشاركها نص على الواتس.</p>
+        </div>
+        <div class="feat">
+          <div class="ico">💾</div>
+          <h3>راوترات محفوظة</h3>
+          <p>تحفظ أكتر من راوتر على الموبايل، وكلمة المرور اختياريًا في التخزين الآمن، وترجع تدخل بضغطة.</p>
+        </div>
+      </div>
+      <div class="notice">
+        <span>ℹ️</span>
+        <div>الواجهة عربية بالكامل، والتطبيق بيشتغل على شبكتك المحلية. مفيش سيرفر ولا حساب، بياناتك واقفة على الموبايل.</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="download">
+    <div class="wrap">
+      <h2>التحميل</h2>
+      <p class="sub">نزّل النسخة اللي على مقاس موبايلك. الأولى هي اللي بتشتغل على أغلب الموبايلات.</p>
+      <div class="dl">
+        <div class="dlcard pick">
+          <span class="tag">ابدأ بالنسخة دي</span>
+          <h3>معالج 64 بت (arm64-v8a)</h3>
+          <p>دي النسخة اللي بتشتغل على أي موبايل أندرويد حديث من آخر ٧-٨ سنين تقريبًا.</p>
+          <div class="fn">app-arm64-v8a-release.apk</div>
+          <a class="btn" href="apk/app-arm64-v8a-release.apk" rel="noopener">تحميل 9.1 ميجا</a>
+        </div>
+        <div class="dlcard">
+          <span class="tag alt">للموبايلات القديمة</span>
+          <h3>معالج 32 بت (armeabi-v7a)</h3>
+          <p>لو الأولى رفضت تتسطّب أو قالت إن الجهاز مش متوافق، نزّل دي.</p>
+          <div class="fn">app-armeabi-v7a-release.apk</div>
+          <a class="btn ghost" href="apk/app-armeabi-v7a-release.apk" rel="noopener">تحميل 8.8 ميجا</a>
+        </div>
+      </div>
+      <div class="notice">
+        <span>🛡️</span>
+        <div>الملفين متوقّعين بنفس مفتاح الإصدار، فأي نسخة جديدة هتتسطّب فوق القديمة من غير ما تمسح بياناتك.</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="install">
+    <div class="wrap">
+      <h2>طريقة التثبيت</h2>
+      <p class="sub">٥ خطوات، وأول حاجة تعملها على الراوتر قبل التطبيق.</p>
+      <div class="steps">
+        <div class="step"><p>من WinBox أو التطبيق الرسمي: <b>IP ← Services ← api</b> وخليها <b>Enabled</b>.
+          <small>وخلّي خانة Available From على شبكتك المحلية بس، زي <code>10.0.0.0/24</code>. متفتحهاش على الإنترنت.</small></p></div>
+        <div class="step"><p>نزّل <code>app-arm64-v8a-release.apk</code> من الزرار اللي فوق.</p></div>
+        <div class="step"><p>افتح الملف، ولو أندرويد سأل «تثبيت تطبيقات غير معروفة» اسمح للمتصفح أو مدير الملفات بالتثبيت.
+          <small>ده طبيعي: الملف مش من متجر Play.</small></p></div>
+        <div class="step"><p>كمّل التثبيت. لو كانت عندك نسخة تجريبية قديمة موقّعة بشكل مختلف، امسحها الأول (شوف المشاكل رقم ٨ تحت).</p></div>
+        <div class="step"><p>افتح التطبيق واكتب بيانات الراوتر: العنوان، البورت، المستخدم، وكلمة المرور، وبعدها <b>CONNECT</b>.
+          <small>البورت الافتراضي في التطبيق <code>9999</code>. لو راوترك لسه على <code>8728</code> غيّره من الخانة، وشوف المشاكل رقم ١ و٢.</small></p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="fixes">
+    <div class="wrap">
+      <h2>المشاكل اللي قابلتنا وحلولها</h2>
+      <p class="sub">دي نفس المشاكل اللي وقفتنا على الراوتر الحقيقي، وحلها اللي اشتغل فعلًا. اضغط على المشكلة تشوف الحل والخطوات.</p>
+
+      <details class="fix">
+        <summary><span class="n">١</span><span>التطبيق مش بيدخل على الراوتر: Connection timed out على البورت 8728، رغم إن الـapi متفعّلة</span></summary>
+        <div class="body">
+          <span class="cause">السبب: قاعدة جدار حماية في الراوتر بترمي أي اتصال على البورت 8728 جاي من أي واجهة غير VPN المزوّد، وهي واقفة فوق القاعدة اللي بتسمح لشبكتك المحلية.</span>
+          <p>في راوترنا القاعدة كانت اسمها <code>MTECH_FREEZE_LOCK</code>، بترمي tcp على البورت 8728 من كل الواجهات ما عدا <code>MTech-VPN</code>، ورقمها صفر — يعني بتتنفّذ قبل قاعدة السماح <code>10.0.0.0/24</code>. عشان كده الـapi شغالة وبرضه الاتصال بيفشل.</p>
+          <p><b>الحل السريع:</b> نرفّع قاعدة السماح فوق قاعدة الحجب.</p>
+          <ol>
+            <li>افتح Terminal في الراوتر (من WinBox، أو من تطبيق MikroTik ← New Terminal).</li>
+            <li>اكتب <code>/ip firewall filter print</code> وشوف رقم القاعدة اللي بتسمح لشبكتك على البورت 8728.</li>
+            <li>لو كانت رقمها ١، اكتب <code>/ip firewall filter move 1 destination=0</code>.</li>
+            <li>ارجع للتطبيق واضغط <b>CONNECT</b> تاني.</li>
+          </ol>
+          <p><b>الحل الدايم:</b> لو القاعدة رجعت مكانها لوحدها (زي ما حصل عندنا، لأن نظام المزوّد بيرجّعها)، غيّر بورت الـapi نفسه بدل ما تصارع القواعد:</p>
+          <ol>
+            <li>في Terminal اكتب <code>/ip service set api port=9999</code>.</li>
+            <li>اتأكد إن البورت اتغيّر: <code>/ip service print</code>.</li>
+            <li>في التطبيق خلّي خانة Port = <code>9999</code> واضغط <b>CONNECT</b>.</li>
+          </ol>
+        </div>
+      </details>
+
+      <details class="fix">
+        <summary><span class="n">٢</span><span>الراوتر محفوظ عندي من الأول، والتطبيق لسه بيحاول يدخل على البورت القديم</span></summary>
+        <div class="body">
+          <span class="cause">السبب: التطبيق بيحفظ كل راوتر بمفتاح مركّب (العنوان + المستخدم + البورت)، فالنسخة المحفوظة القديمة فاضلة على 8728 حتى بعد ما غيّرت البورت على الراوتر.</span>
+          <p><b>الحل:</b> تفتح الراوتر المحفوظ وتعدّل البورت، أو تمسحه وتحفظه من الأول.</p>
+          <ol>
+            <li>في شاشة الدخول اضغط تبويب <b>SAVED</b>.</li>
+            <li>اضغط على اسم الراوتر — الخانات هتتعبى بالبيانات القديمة، ومنها البورت.</li>
+            <li>غيّر خانة Port لـ<code>9999</code> (أو البورت اللي ظبطته على الراوتر) واضغط <b>SAVE</b>.</li>
+            <li>أو اضغط أيقونة الحذف جنب الراوتر، وبعدها اكتب البيانات من الأول واحفظها.</li>
+          </ol>
+        </div>
+      </details>
+
+      <details class="fix">
+        <summary><span class="n">٣</span><span>رسالة «تأكد إنك على نفس الشبكة وإن خدمة api مفعّلة»</span></summary>
+        <div class="body">
+          <span class="cause">السبب: خدمة api نفسها مقفولة على الراوتر، أو مقيّدة بعنوان مش شبكتك.</span>
+          <p><b>الحل:</b> تفتح الخدمة وتسمح لشبكتك المحلية بس.</p>
+          <ol>
+            <li>WinBox ← <b>IP ← Services</b> ← دوس على <code>api</code>.</li>
+            <li>علّم <b>Enabled</b>، وخانة <b>Available From</b> اكتب فيها شبكتك، مثلًا <code>10.0.0.0/24</code>.</li>
+            <li>لو الخدمة على بورت غير 8728، اكتب نفس البورت في التطبيق.</li>
+            <li>اتأكد إن الموبايل على نفس شبكة الراوتر (واي فاي الراوتر نفسه، مش بيانات الموبايل).</li>
+          </ol>
+        </div>
+      </details>
+
+      <details class="fix">
+        <summary><span class="n">٤</span><span>الكروت بتتعمل على الراوتر، بس العميل مش بيدخل بيها: «خطأ في اسم المستخدم أو كلمة المرور»</span></summary>
+        <div class="body">
+          <span class="cause">السبب: الكارت كان بيتعمل باسم مستخدم وكلمة مرور بنفس الكود، وصفحة دخول الهوتسبوت بتاعتنا بتطلب خانة واحدة بس (من غير باسورد) — فالمستخدم بيتقارن بكلمة مرور وهو داخل بالكود لوحده.</span>
+          <p><b>الحل:</b> تخلي الكارت يتعمل من غير كلمة مرور، أو تفعّل الخيار لو صفحتك فيها خانة باسورد.</p>
+          <ol>
+            <li>في شاشة إنشاء الكروت، كارت <b>«نوع الكارت»</b> بيقول: <b>رقم الدخول فقط</b>.</li>
+            <li>سيب سويتش <b>«كلمة المرور = الكود»</b> مقفول لو صفحة الدخول بتطلب اسم المستخدم بس (ده الافتراضي).</li>
+            <li>فعّله لو صفحة الدخول فيها خانة باسورد فعلًا.</li>
+            <li>اعمل كارت واحد الأول وجرّب تدخل بيه، وبعد ما يشتغل اعمل الدفعة كلها.</li>
+          </ol>
+        </div>
+      </details>
+
+      <details class="fix">
+        <summary><span class="n">٥</span><span>الكارت بيطلع من غير مدة ولا حجم — البروفايل بيحدد السرعة بس</span></summary>
+        <div class="body">
+          <span class="cause">السبب: بروفايل الهوتسبوت في MikroTik بيحدد السرعة فقط، مش مدة الكارت ولا حجمه. المدة والحجم بيتكتبوا على المستخدم نفسه.</span>
+          <p><b>الحل:</b> تختار المدة والحجم من التطبيق قبل الإنشاء، وهو بيبعتهم مع الكارت.</p>
+          <ol>
+            <li>في شاشة إنشاء الكروت اختار <b>المدة</b> و<b>الحجم</b> من القوايم.</li>
+            <li>اتأكد إن البروفايل المختار هو بروفايل السرعة اللي عايزها (مثلًا <code>1m</code>).</li>
+            <li>اعمل الكروت، وبعدها من WinBox ← <b>IP ← Hotspot ← Users</b> اتأكد إن خانة Uptime Limit وBytes Total اتكتبوا على المستخدم.</li>
+          </ol>
+          <p>ده نفس شكل الكارت الشغال عندنا في المحل: بروفايل سرعة + <code>01:00:00</code> مدة + <code>262144k</code> حجم، وكلمة مرور فاضية.</p>
+        </div>
+      </details>
+
+      <details class="fix">
+        <summary><span class="n">٦</span><span>عايز أفتح التطبيق على الراوتر من برّه الشبكة</span></summary>
+        <div class="body">
+          <span class="cause">السبب: خدمة api على البورت 8728 غير مشفّرة، ومرتبطة بشبكتك المحلية — ومش المفروض تتفتح على الإنترنت.</span>
+          <p><b>الحل:</b> تستخدم التطبيق على نفس شبكة الراوتر، أو تدخل الشبكة من برّه بـVPN، مش بفتح البورت على النت.</p>
+          <ol>
+            <li>لو راوترك فيه VPN (زي <code>MTech-VPN</code> عندنا)، وصّل الموبايل عليه الأول، وبعدها التطبيق هيشوف الراوتر.</li>
+            <li>متضيفش forward للبورت 8728 أو 9999 على الإنترنت — الباسورد بيمشي على الشبكة غير مشفّر.</li>
+            <li>البورت المشفّر <code>8729</code> (api-ssl) لسه مش مدعوم في النسخة دي، فهو مش بديل دلوقتي.</li>
+          </ol>
+        </div>
+      </details>
+
+      <details class="fix">
+        <summary><span class="n">٧</span><span>العربي في ملف الـPDF بيطلع مربعات فاضية</span></summary>
+        <div class="body">
+          <span class="cause">السبب: خط الـPDF الافتراضي مفيهوش حروف عربية، فكان بيطلع مربعات مكان النصوص العربية في هيدر الكارت.</span>
+          <p><b>الحل:</b> التطبيق بقى شايل خط عربي (Amiri) جواه، والنصوص العربية بتطلع صح من غير أي إعداد منك.</p>
+          <ol>
+            <li>اتأكد إنك على النسخة 1.0.0 (تظهر تحت اسم التطبيق في شاشة الدخول).</li>
+            <li>اعمل الكروت من جديد وصدّر الـPDF.</li>
+            <li>لو لسه بتشوف مربعات، يبقى الـPDF متولّد من نسخة قديمة — امسحها وثبّت النسخة من الصفحة دي.</li>
+          </ol>
+        </div>
+      </details>
+
+      <details class="fix">
+        <summary><span class="n">٨</span><span>التطبيق مش بيتسطّب: «App not installed» أو «التطبيق مش متوافق مع الجهاز»</span></summary>
+        <div class="body">
+          <span class="cause">السبب: أندرويد بيرفض يحدّث تطبيق بتوقيع مختلف عن التوقيع اللي متسطّب. النسخ التجريبية القديمة كانت موقّعة بمفتاح debug، والنسخة اللي هنا موقّعة بمفتاح الإصدار.</span>
+          <p><b>الحل:</b> تشيل النسخة القديمة مرة واحدة، وبعد كده التحديثات كلها هتسطّب فوق بعضها.</p>
+          <ol>
+            <li>إعدادات الموبايل ← التطبيقات ← VipMikroTik ← إزالة التثبيت.</li>
+            <li>ثبّت النسخة الجديدة من الزرار اللي فوق.</li>
+            <li>لو ظهرت «مش متوافق مع الجهاز»، نزّل نسخة <code>armeabi-v7a</code> (32 بت) بدل الأولى.</li>
+            <li>لو الملف نزل بامتداد غريب أو فاضي، نزّله من متصفح تاني (Chrome) — بعض المتصفحات بتمنع تنزيل APK.</li>
+          </ol>
+        </div>
+      </details>
+
+      <details class="fix">
+        <summary><span class="n">٩</span><span>«اختر بروفايل الهوتسبوت أولًا» — قايمة البروفايلات فاضية</span></summary>
+        <div class="body">
+          <span class="cause">السبب: مفيش بروفايلات هوتسبوت متعرّفة على الراوتر، أو المستخدم اللي التطبيق داخل بيه مالوش صلاحية يقراها.</span>
+          <p><b>الحل:</b> تعمل بروفايل على الراوتر، وتدي المستخدم صلاحية <code>api</code> و<code>read</code> و<code>write</code>.</p>
+          <ol>
+            <li>WinBox ← <b>IP ← Hotspot ← User Profiles</b> ← <b>+</b>، وسمّيه مثلًا <code>1m</code> وحدد السرعة.</li>
+            <li>WinBox ← <b>System ← Users</b> ← المستخدم بتاع التطبيق ← <b>Groups</b>، وخلي المجموعة فيها api و read و write.</li>
+            <li>ارجع للتطبيق، اخرج وادخل تاني، وهتلاقي البروفايل ظهر في القايمة.</li>
+          </ol>
+        </div>
+      </details>
+
+      <details class="fix">
+        <summary><span class="n">١٠</span><span>مفيش اكتشاف أوتوماتيك للراوتر</span></summary>
+        <div class="body">
+          <span class="cause">السبب: اكتشاف الراوترات (MNDP) مش مفعّل في النسخة دي.</span>
+          <p><b>الحل:</b> تكتب عنوان الراوتر بإيدك — عادة <code>10.0.0.2</code> أو <code>192.168.88.1</code>.</p>
+          <ol>
+            <li>لو مش عارف عنوان الراوتر، افتح تطبيق MikroTik الرسمي أو WinBox وشوف الـIP اللي بتدخل بيه.</li>
+            <li>اكتبه في خانة Address، والبورت اللي ظبطته على الراوتر، واضغط <b>CONNECT</b>.</li>
+          </ol>
+        </div>
+      </details>
+
+      <div class="notice warn">
+        <span>⚠️</span>
+        <div>مهم: البورت 8728 غير مشفّر. خلي خدمة api على شبكتك المحلية بس، ولو تقدر استخدم بورت غير الافتراضي زي 9999.</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="file">
+    <div class="wrap">
+      <h2>تفاصيل الملف</h2>
+      <p class="sub">البيانات دي مقروءة من الـAPK نفسه، وتقدر تتأكد منها بعد التحميل.</p>
+
+      <div class="filecard">
+        <div class="top">
+          <svg width="34" height="34" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <rect x="3" y="3" width="18" height="18" rx="4" stroke="#ffb020" stroke-width="1.7"/>
+            <path d="M8 9h8M8 12.5h8M8 16h5" stroke="#958ab3" stroke-width="1.5" stroke-linecap="round"/>
+          </svg>
+          <div>
+            <div class="fname">app-arm64-v8a-release.apk</div>
+            <div class="fsize">9,549,504 بايت (9.1 ميجا) • ملف أندرويد • 64 بت</div>
+          </div>
+          <a class="btn" style="margin-inline-start:auto" href="apk/app-arm64-v8a-release.apk" rel="noopener">تحميل</a>
+        </div>
+        <div class="rows">
+          <div class="row"><span class="k">اسم البرنامج</span><span class="v">VipMikroTik</span></div>
+          <div class="row"><span class="k">اسم الحزمة</span><span class="v">com.vipstore.vipmikrotik</span></div>
+          <div class="row"><span class="k">الإصدار</span><span class="v">1.0.0 (versionCode 1)</span></div>
+          <div class="row"><span class="k">نظام التشغيل</span><span class="v">Android 5.0+ (minSdk 21, targetSdk 34)</span></div>
+          <div class="row"><span class="k">نوع المعالج</span><span class="v">arm64-v8a</span></div>
+          <div class="row"><span class="k">التوقيع</span><span class="v">CN=VipMikroTik, O=VipStore, L=Cairo, C=EG</span></div>
+          <div class="row"><span class="k">الحجم</span><span class="v">9,549,504 bytes</span></div>
+          <div class="row">
+            <span class="k">SHA-256</span>
+            <div class="hashline">
+              <span class="v" id="hash1">ecd7d835efd33771940acaef04dce68492c69c9cdac0c90d0b054e3c1fe4f03c</span>
+              <button class="copy" data-hash="hash1" type="button">نسخ</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="filecard">
+        <div class="top">
+          <svg width="34" height="34" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <rect x="3" y="3" width="18" height="18" rx="4" stroke="#a855f7" stroke-width="1.7"/>
+            <path d="M8 9h8M8 12.5h8M8 16h5" stroke="#958ab3" stroke-width="1.5" stroke-linecap="round"/>
+          </svg>
+          <div>
+            <div class="fname">app-armeabi-v7a-release.apk</div>
+            <div class="fsize">9,198,390 بايت (8.8 ميجا) • ملف أندرويد • 32 بت</div>
+          </div>
+          <a class="btn ghost" style="margin-inline-start:auto" href="apk/app-armeabi-v7a-release.apk" rel="noopener">تحميل</a>
+        </div>
+        <div class="rows">
+          <div class="row"><span class="k">اسم الحزمة</span><span class="v">com.vipstore.vipmikrotik</span></div>
+          <div class="row"><span class="k">الإصدار</span><span class="v">1.0.0 (versionCode 1)</span></div>
+          <div class="row"><span class="k">نوع المعالج</span><span class="v">armeabi-v7a</span></div>
+          <div class="row"><span class="k">الحجم</span><span class="v">9,198,390 bytes</span></div>
+          <div class="row">
+            <span class="k">SHA-256</span>
+            <div class="hashline">
+              <span class="v" id="hash2">1325e0ef7fcabf91b56c93857ff72d9295ea92b33538f89e37c70dc3781eb793</span>
+              <button class="copy" data-hash="hash2" type="button">نسخ</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="notice">
+        <span>🧪</span>
+        <div>النسخة دي لسه مش متجرَّبة على أجهزة كتير — لو قابلتك حاجة مش موجودة في القايمة فوق، ابعتلي وأنا أضيفها هنا.</div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap fwrap">
+    <span class="sig">By<b>Ahmed</b>Ashry</span>
+    <span>آخر تحديث للصفحة: 30 ديسمبر 2026</span>
+  </div>
+</footer>
+
+<div class="toast" id="toast">اتنقلت البصمة</div>
+<script>
+  document.querySelectorAll('.copy').forEach(function(btn){
+    btn.addEventListener('click', async function(){
+      var el = document.getElementById(btn.getAttribute('data-hash'));
+      var h = el.textContent.trim();
+      try { await navigator.clipboard.writeText(h); }
+      catch(e){
+        var t = document.createElement('textarea'); t.value = h; document.body.appendChild(t);
+        t.select(); document.execCommand('copy'); t.remove();
+      }
+      var toast = document.getElementById('toast');
+      toast.classList.add('show');
+      setTimeout(function(){ toast.classList.remove('show'); }, 1600);
+    });
+  });
+</script>
+</body>
+</html>
