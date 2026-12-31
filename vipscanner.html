@@ -1,0 +1,360 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<title>Vip Scanner: تحميل برنامج المسح والطباعة للويندوز</title>
+<meta name="description" content="Vip Scanner برنامج ويندوز للمسح الضوئي وطباعة المستندات والصور الشخصية والبطاقات وشهادات الميلاد، مع أدوات ملفات واستخراج نص وتحسين صور. صور من البرنامج وطريقة التحميل.">
+<meta property="og:title" content="Vip Scanner: تحميل">
+<meta property="og:description" content="برنامج ويندوز للمسح الضوئي وطباعة المستندات والصور الشخصية في مكان واحد.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23130d22'/%3E%3Cpath d='M20 12h16l10 10v30H20z' fill='none' stroke='%23ffb020' stroke-width='4' stroke-linejoin='round'/%3E%3Cpath d='M24 34h18M24 42h12' stroke='%23a855f7' stroke-width='4' stroke-linecap='round'/%3E%3C/svg%3E">
+<style>
+  :root{
+    --bg:#07040d; --bg2:#0b0716; --card:#130d22; --card2:#181129; --card3:#1f1735;
+    --line:rgba(255,255,255,.075); --line2:rgba(255,255,255,.14);
+    --text:#f3edff; --muted:#c9bfe0; --dim:#958ab3;
+    --accent:#ffb020; --accent2:#ff4d6d; --accent3:#a855f7; --ok:#37d67a;
+    --font:"Cairo","Tajawal","Segoe UI",Tahoma,Arial,sans-serif;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--bg);color:var(--text);font-family:var(--font);line-height:1.75;-webkit-font-smoothing:antialiased}
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+  header{position:sticky;top:0;z-index:20;background:rgba(7,4,13,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+  .nav{display:flex;align-items:center;gap:22px;height:66px}
+  .brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:19px;letter-spacing:.2px}
+  .brand svg{width:30px;height:30px}
+  .brand b{color:var(--accent)}
+  .nav .links{display:flex;gap:18px;margin-inline-start:auto;font-size:15px;color:var(--muted)}
+  .nav .links a:hover{color:var(--text)}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;
+    background:linear-gradient(100deg,#ffb020,#ffd27d);color:#1a0a00;font-weight:900;border:0;border-radius:12px;
+    padding:12px 22px;font-size:16px;cursor:pointer;font-family:inherit;box-shadow:0 14px 38px rgba(255,176,32,.32);
+    transition:transform .18s,box-shadow .18s}
+  .btn:hover{transform:translateY(-2px);box-shadow:0 20px 46px rgba(255,176,32,.45)}
+  .btn.ghost{background:rgba(255,255,255,.055);color:var(--text);border:1px solid var(--line2);box-shadow:none}
+  .btn.ghost:hover{background:rgba(255,255,255,.1)}
+  .nav .btn{padding:9px 18px;font-size:15px}
+  @media(max-width:860px){.nav .links{display:none}}
+  .hero{padding:64px 0 26px;background:
+    radial-gradient(900px 420px at 78% -10%, rgba(255,176,32,.14), transparent 60%),
+    radial-gradient(700px 380px at 12% 0%, rgba(168,85,247,.14), transparent 60%)}
+  .hero-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:40px;align-items:center}
+  @media(max-width:860px){.hero-grid{grid-template-columns:1fr;gap:26px}}
+  .pill{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);background:var(--card);
+    color:var(--muted);font-size:15px;padding:7px 16px;border-radius:999px;margin-bottom:18px}
+  .pill i{width:8px;height:8px;border-radius:50%;background:var(--ok);display:inline-block}
+  h1{font-size:clamp(30px,4.4vw,50px);line-height:1.25;margin:0 0 14px;font-weight:900;letter-spacing:-.5px}
+  h1 span{color:var(--accent)}
+  .lead{color:var(--muted);font-size:18px;margin:0 0 26px;max-width:46ch}
+  .cta{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+  .meta{color:var(--muted);font-size:14px;margin-top:14px}
+  .hero-card{background:linear-gradient(180deg,var(--card2),var(--card));border:1px solid var(--line);
+    border-radius:20px;padding:26px;text-align:center}
+  .hero-card svg{width:120px;height:120px}
+  .hero-card .name{font-weight:800;font-size:22px;margin-top:8px}
+  .hero-card .ver{color:var(--accent);font-size:14px;letter-spacing:1px}
+  .hero-card .sig{color:var(--dim);font-size:12.5px;margin-top:2px;letter-spacing:.4px}
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;padding:26px 0 10px}
+  @media(max-width:820px){.stats{grid-template-columns:repeat(2,1fr)}}
+  .stat{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;text-align:center}
+  .stat b{display:block;font-size:20px;color:var(--accent)}
+  .stat span{color:var(--muted);font-size:13.5px}
+  section{padding:52px 0;scroll-margin-top:78px}
+  h2{font-size:clamp(23px,3vw,32px);margin:0 0 8px;font-weight:800}
+  .sub{color:var(--muted);margin:0 0 28px;font-size:16px}
+  .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+  @media(max-width:900px){.grid3{grid-template-columns:1fr 1fr}}
+  @media(max-width:620px){.grid3{grid-template-columns:1fr}}
+  .feat{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px}
+  .feat .ico{font-size:22px;margin-bottom:6px}
+  .feat h3{margin:0 0 6px;font-size:17px;font-weight:700}
+  .feat p{margin:0;color:var(--muted);font-size:14.5px}
+  .steps{counter-reset:s;display:grid;gap:12px}
+  .step{display:flex;gap:14px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+  .step:before{counter-increment:s;content:counter(s);flex:0 0 30px;height:30px;border-radius:50%;
+    background:rgba(255,176,32,.14);color:var(--accent);font-weight:800;display:flex;align-items:center;justify-content:center;font-size:14px}
+  .step p{margin:0;font-size:15.5px}
+  .step small{display:block;color:var(--muted);font-size:13.5px;margin-top:3px}
+  code{background:#0b0716;border:1px solid var(--line);border-radius:8px;padding:2px 8px;font-size:13.5px;
+    font-family:"Consolas",ui-monospace,monospace;direction:ltr;display:inline-block}
+  .dl{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  @media(max-width:760px){.dl{grid-template-columns:1fr}}
+  .dlcard{background:linear-gradient(180deg,var(--card2),var(--card));border:1px solid var(--line);border-radius:18px;padding:22px;display:flex;flex-direction:column;gap:8px}
+  .dlcard.pick{border-color:rgba(255,176,32,.45)}
+  .dlcard .tag{align-self:flex-start;font-size:12px;color:#ffd9a0;background:rgba(255,176,32,.08);
+    border:1px solid rgba(255,176,32,.28);border-radius:999px;padding:3px 10px}
+  .dlcard .tag.alt{color:#d9c8ff;background:rgba(168,85,247,.1);border-color:rgba(168,85,247,.3)}
+  .dlcard h3{margin:0;font-size:19px;font-weight:800}
+  .dlcard .fn{direction:ltr;text-align:left;font-family:"Consolas",ui-monospace,monospace;font-size:12.5px;color:var(--dim);word-break:break-all}
+  .dlcard p{margin:0;color:var(--muted);font-size:14.5px}
+  .dlcard .btn{margin-top:6px}
+  .filecard{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;margin-bottom:16px}
+  .filecard .top{display:flex;align-items:center;gap:14px;padding:18px 20px;border-bottom:1px solid var(--line);background:var(--card2)}
+  .filecard .top .fname{font-weight:700;direction:ltr;text-align:left;font-family:"Consolas",ui-monospace,monospace;font-size:15px}
+  .filecard .top .fsize{color:var(--muted);font-size:13.5px}
+  .rows{padding:6px 20px 18px}
+  .row{display:flex;gap:14px;padding:10px 0;border-bottom:1px dashed var(--line);font-size:14.5px;flex-wrap:wrap}
+  .row:last-child{border-bottom:0}
+  .row .k{color:var(--muted);min-width:130px}
+  .row .v{direction:ltr;text-align:left;font-family:"Consolas",ui-monospace,monospace;font-size:13px;word-break:break-all}
+  .hashline{display:flex;gap:10px;align-items:flex-start;flex-wrap:wrap}
+  .copy{background:transparent;border:1px solid var(--line);color:var(--muted);border-radius:8px;padding:4px 10px;font-size:12.5px;cursor:pointer;font-family:inherit;white-space:nowrap}
+  .copy:hover{color:var(--text);border-color:var(--accent)}
+  .fix{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:0;margin-bottom:12px;overflow:hidden}
+  .fix summary{cursor:pointer;list-style:none;padding:16px 20px;font-weight:700;font-size:16px;display:flex;gap:12px;align-items:flex-start}
+  .fix summary::-webkit-details-marker{display:none}
+  .fix summary .n{flex:0 0 26px;height:26px;border-radius:8px;background:rgba(255,77,109,.12);color:#ff8fa3;
+    display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:800}
+  .fix[open] summary{border-bottom:1px solid var(--line)}
+  .fix .body{padding:16px 20px 20px;color:var(--muted);font-size:14.8px}
+  .fix .body p{margin:0 0 10px}
+  .fix .body p:last-child{margin-bottom:0}
+  .fix .body b{color:var(--text)}
+  .fix .body ol{margin:6px 0 0;padding-inline-start:22px}
+  .fix .body li{margin-bottom:6px}
+  .fix .cause{display:block;color:#ffb3c0;font-size:13.5px;margin-bottom:8px}
+  details.simple{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 18px;margin-bottom:10px}
+  details.simple summary{cursor:pointer;font-weight:700;font-size:15.5px;list-style:none}
+  details.simple summary::-webkit-details-marker{display:none}
+  details.simple p{color:var(--muted);margin:10px 0 0;font-size:14.5px}
+  .notice{display:flex;gap:12px;background:rgba(255,176,32,.06);border:1px solid rgba(255,176,32,.22);
+    border-radius:14px;padding:14px 18px;font-size:14.5px;color:#f3edff;margin-top:18px}
+  .notice.warn{background:rgba(255,77,109,.07);border-color:rgba(255,77,109,.28)}
+  footer{border-top:1px solid var(--line);padding:26px 0;color:var(--muted);font-size:13.5px;margin-top:20px}
+  footer .fwrap{display:flex;gap:16px;justify-content:space-between;flex-wrap:wrap;align-items:center}
+  footer .sig{font-weight:800;color:var(--text)}
+  footer .sig b{color:var(--accent)}
+  .toast{position:fixed;bottom:22px;left:50%;transform:translateX(-50%) translateY(20px);opacity:0;
+    background:var(--accent);color:#1a0a00;font-weight:700;padding:10px 18px;border-radius:10px;
+    transition:.25s;pointer-events:none;font-size:14px}
+  .toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+
+  /* gallery */
+  .shots{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+  @media(max-width:620px){.shots{grid-template-columns:1fr}}
+  .shot{display:block;background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;
+    transition:transform .18s,border-color .18s}
+  .shot:hover{border-color:rgba(255,176,32,.5);transform:translateY(-2px)}
+  .shot img{display:block;width:100%;height:auto;background:#0b0716}
+  .shot span{display:block;padding:10px 14px;font-size:13.5px;color:var(--muted)}
+  .shot span b{color:var(--text);font-weight:700}
+  .lightbox{position:fixed;inset:0;z-index:60;background:rgba(4,2,8,.93);display:none;align-items:center;justify-content:center;padding:24px}
+  .lightbox.on{display:flex}
+  .lightbox img{max-width:100%;max-height:100%;border-radius:10px;box-shadow:0 24px 70px rgba(0,0,0,.6)}
+  .lightbox .x{position:absolute;top:14px;inset-inline-end:18px;width:42px;height:42px;border-radius:50%;
+    background:rgba(255,255,255,.1);border:1px solid var(--line2);color:#f3edff;font-size:20px;cursor:pointer;font-family:inherit}
+  .lightbox .x:hover{background:rgba(255,255,255,.2)}
+  .dlcard .sub2{color:var(--dim);font-size:13px}
+  .feat .ico{color:var(--accent)}
+  .feat .ico svg{width:24px;height:24px;display:block}
+  .notice .nicon{color:var(--accent);flex:0 0 18px}
+  .notice .nicon svg{width:18px;height:18px;display:block;margin-top:4px}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="./">
+      <svg viewBox="0 0 64 64" aria-hidden="true">
+        <rect width="64" height="64" rx="14" fill="#130d22"/>
+        <path d="M20 24h24l-2.5 22h-19z" fill="none" stroke="#ffb020" stroke-width="4" stroke-linejoin="round"/>
+        <path d="M25 24a7 7 0 0 1 14 0" fill="none" stroke="#a855f7" stroke-width="4" stroke-linecap="round"/>
+      </svg>
+      <span>By<b>Ahmed</b>Ashry</span>
+    </a>
+    <nav class="links">
+      <a href="#shots">صور البرنامج</a>
+      <a href="#features">المميزات</a>
+      <a href="#download">التحميل</a>
+    </nav>
+    <a class="btn" href="#download">تحميل</a>
+  </div>
+</header>
+
+<main id="top">
+  <div class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="pill"><i></i> ويندوز 10 / 11 • إصدار 3.2</div>
+        <h1>Vip Scanner <span>المسح والطباعة في برنامج واحد</span></h1>
+        <p class="lead">
+          برنامج ويندوز بيلم شغل المسح الضوئي كله في مكان واحد: المستندات، البطاقات، شهادات الميلاد،
+          والصور الشخصية. تختار الورقة أو الصورة، تظبط القص والمقاس، وتطبع، ومعاه أدوات ملفات
+          واستخراج نص وتحسين صور.
+        </p>
+        <div class="cta">
+          <a class="btn" href="#download">تحميل Vip Scanner</a>
+          <a class="btn ghost" href="#shots">صور البرنامج</a>
+        </div>
+        <p class="meta">ملف تثبيت ويندوز • إصدار 3.2 • التحميل من صفحة الإصدارات</p>
+      </div>
+      <div class="hero-card">
+        <svg viewBox="0 0 64 64" aria-hidden="true">
+          <rect width="64" height="64" rx="16" fill="#0b0716"/>
+          <path d="M18 14h18l10 10v26H18z" fill="none" stroke="#ffb020" stroke-width="4" stroke-linejoin="round"/>
+          <path d="M24 34h16M24 42h10" stroke="#a855f7" stroke-width="4" stroke-linecap="round"/>
+          <path d="M14 20v-4h4M50 20v-4h-4M14 40v4h4M50 40v4h-4" fill="none" stroke="#37d67a" stroke-width="3" stroke-linecap="round"/>
+        </svg>
+        <div class="name">Vip Scanner</div>
+        <div class="ver">VERSION 3.2</div>
+        <div class="sig">ByAhmedAshry</div>
+      </div>
+    </div>
+    <div class="wrap stats">
+      <div class="stat"><b>3.2</b><span>الإصدار</span></div>
+      <div class="stat"><b>Windows 10 / 11</b><span>نظام التشغيل</span></div>
+      <div class="stat"><b>ملف تثبيت (.exe)</b><span>نوع الملف</span></div>
+      <div class="stat"><b>عربي</b><span>لغة الواجهة</span></div>
+    </div>
+  </div>
+
+  <section id="shots">
+    <div class="wrap">
+      <h2>صور من البرنامج</h2>
+      <p class="sub">صورة لكل تبويب. اضغط على أي صورة تشوفها بحجمها الكامل.</p>
+      <div class="shots">
+      <a class="shot" href="media/vipscanner/01-documents-scan.jpg" target="_blank" rel="noopener">
+        <img src="media/vipscanner/01-documents-scan.jpg" alt="تبويب المستندات: المصادر والصفحات، كشف الحواف، ومعاينة الصفحة الممسوحة قبل الحفظ" loading="lazy" width="1280" height="881">
+        <span><b>المستندات</b> المصادر والصفحات، كشف الحواف، ومعاينة الصفحة قبل الحفظ.</span>
+      </a>
+      <a class="shot" href="media/vipscanner/02-cards.jpg" target="_blank" rel="noopener">
+        <img src="media/vipscanner/02-cards.jpg" alt="تبويب البطاقات: بطاقة الهوية على ورقة A4 بمقاس 85.6×54 مم بوجهين" loading="lazy" width="1280" height="881">
+        <span><b>البطاقات</b> بطاقة الهوية على A4 بمقاس 85.6×54 مم، وجه أمامي وخلفي، وترتيب فوق بعض أو جنب بعض.</span>
+      </a>
+      <a class="shot" href="media/vipscanner/03-birth-certificate.jpg" target="_blank" rel="noopener">
+        <img src="media/vipscanner/03-birth-certificate.jpg" alt="تبويب شهادات ميلاد: نسختان على ورقة A4 عرضي مع خط قص" loading="lazy" width="1280" height="881">
+        <span><b>شهادات ميلاد</b> نسختان على ورقة A4 واحدة (عرضي)، مع خط قص وترتيب الورقة.</span>
+      </a>
+      <a class="shot" href="media/vipscanner/04-personal-photos.jpg" target="_blank" rel="noopener">
+        <img src="media/vipscanner/04-personal-photos.jpg" alt="تبويب صور شخصية: 4×6 سم على ورقة A4 مع المقاس والهامش والمسافات" loading="lazy" width="1280" height="881">
+        <span><b>صور شخصية</b> 4×6 سم على ورقة A4، مع ضبط المقاس والهامش والمسافات وخطوط القص.</span>
+      </a>
+      <a class="shot" href="media/vipscanner/05-file-tools.jpg" target="_blank" rel="noopener">
+        <img src="media/vipscanner/05-file-tools.jpg" alt="تبويب أدوات الملفات: ضغط الصور، تحويل لـJPG، دمج وتقسيم وضغط PDF" loading="lazy" width="1280" height="881">
+        <span><b>أدوات الملفات</b> ضغط الصور، تحويل لـJPG، دمج وتقسيم وضغط PDF، واستخراج صفحات. كل المعالجة على الجهاز بدون إنترنت.</span>
+      </a>
+      <a class="shot" href="media/vipscanner/06-text-extraction.jpg" target="_blank" rel="noopener">
+        <img src="media/vipscanner/06-text-extraction.jpg" alt="تبويب الاستخراج النصي: اختيار الصفحات وبدء الاستخراج ونسخ النص" loading="lazy" width="1280" height="881">
+        <span><b>استخراج النص</b> تختار الصفحات، تبدأ الاستخراج، وتنسخ النص المستخرج.</span>
+      </a>
+      <a class="shot" href="media/vipscanner/07-enhance.jpg" target="_blank" rel="noopener">
+        <img src="media/vipscanner/07-enhance.jpg" alt="تبويب تحسين الصورة: تحسين بالذكاء الاصطناعي بموديل Real-ESRGAN مع مقارنة قبل وبعد" loading="lazy" width="1280" height="881">
+        <span><b>تحسين الصورة</b> تحسين بالذكاء الاصطناعي بموديل Real-ESRGAN محليًا، مع مقارنة قبل وبعد.</span>
+      </a>
+      <a class="shot" href="media/vipscanner/08-government.jpg" target="_blank" rel="noopener">
+        <img src="media/vipscanner/08-government.jpg" alt="تبويب خدمات حكومية: استعلام تكافل وكرامة بالرقم القومي وطباعة النتيجة" loading="lazy" width="1280" height="881">
+        <span><b>خدمات حكومية</b> استعلام تكافل وكرامة بالرقم القومي، مع إخراج وطباعة النتيجة.</span>
+      </a>
+      </div>
+    </div>
+  </section>
+
+  <section id="features">
+    <div class="wrap">
+      <h2>المميزات</h2>
+      <p class="sub">اللي بيعمله البرنامج، باختصار.</p>
+      <div class="grid3">
+        <div class="feat">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8V6a2 2 0 0 1 2-2h2"/><path d="M16 4h2a2 2 0 0 1 2 2v2"/><path d="M20 16v2a2 2 0 0 1-2 2h-2"/><path d="M8 20H6a2 2 0 0 1-2-2v-2"/><path d="M7 12h10"/></svg></div>
+          <h3>مسح المستندات</h3>
+          <p>تدخّل الورقة أو الصورة، والبرنامج يظبط القص والحواف ويطلّع صفحة A4 جاهزة للطباعة.</p>
+        </div>
+        <div class="feat">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="7" height="7" rx="1.5"/><rect x="14" y="4" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="6" rx="1.5"/><rect x="14" y="14" width="7" height="6" rx="1.5"/></svg></div>
+          <h3>قوالب الصور الشخصية</h3>
+          <p>٦ صور (2×3)، ٨ صور (2×4)، صورة واحدة، صورتان، أو ٣ صور، بمقاس 4×6 على ورقة A4.</p>
+        </div>
+        <div class="feat">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5.5" width="18" height="13" rx="2.5"/><circle cx="8.5" cy="11" r="2"/><path d="M5.5 16c.6-1.5 1.7-2.2 3-2.2s2.4.7 3 2.2"/><path d="M14 10h4M14 13.5h4"/></svg></div>
+          <h3>البطاقات وشهادات الميلاد</h3>
+          <p>بطاقة الهوية بمقاس 85.6×54 مم بوجهين، وشهادتين ميلاد على ورقة A4 واحدة بخط قص.</p>
+        </div>
+        <div class="feat">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7.5A2 2 0 0 1 5 5.5h3.5l2 2.5H19a2 2 0 0 1 2 2v7.5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M8 13h8"/></svg></div>
+          <h3>أدوات الملفات</h3>
+          <p>ضغط الصور، تحويل لـJPG، دمج وتقسيم وضغط PDF، واستخراج الصفحات، كله على الجهاز بدون إنترنت.</p>
+        </div>
+        <div class="feat">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19V6.5A1.5 1.5 0 0 1 6.5 5H19"/><path d="M8 19h8"/><path d="M10 15.5 13.5 8l3.5 7.5"/><path d="M11.3 13.2h4.4"/></svg></div>
+          <h3>استخراج النص وتحسين الصورة</h3>
+          <p>تطلع النص من صفحات الـPDF، وتحسّن الصور بالذكاء الاصطناعي محليًا مع مقارنة قبل وبعد.</p>
+        </div>
+        <div class="feat">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3.5h12v17l-3-2-3 2-3-2-3 2z"/><path d="M9.5 8h5M9.5 12h5"/></svg></div>
+          <h3>تقرير طباعة وسجل يومي</h3>
+          <p>قبل الطباعة بيوريك الورق والمبلغ، وكل عملية بتتسجل بسعرها في سجل اليوم مع تصدير CSV.</p>
+        </div>
+      </div>
+      <div class="notice">
+        <span class="nicon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 11v6"/><path d="M12 7.6h.01"/></svg></span>
+        <div>البرنامج بيشتغل على ويندوز 10 وويندوز 11، والواجهة عربية بالكامل.</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="download">
+    <div class="wrap">
+      <h2>التحميل</h2>
+      <p class="sub">ملف التثبيت بيتنزّل من صفحة الإصدارات على GitHub.</p>
+      <div class="dl">
+        <div class="dlcard pick">
+          <span class="tag">آخر إصدار</span>
+          <h3>Vip Scanner 3.2</h3>
+          <p>افتح صفحة الإصدارات وهتلاقي فيها آخر إصدار منشور وملف التثبيت بتاعه.</p>
+          <div class="sub2">Windows 10 / 11 • ملف تثبيت (.exe)</div>
+          <a class="btn" href="https://github.com/masterahmed33349-sudo/VipScanner-Releases/releases" rel="noopener">صفحة الإصدارات</a>
+        </div>
+        <div class="dlcard">
+          <span class="tag alt">قبل التثبيت</span>
+          <h3>ملاحظة</h3>
+          <p>الملف مش موقّع بشهادة رقمية، فممكن ويندوز يعرض تحذير SmartScreen. اضغط More info وبعدها Run anyway.</p>
+          <div class="sub2">التثبيت محتاج صلاحيات مسؤول (Administrator).</div>
+        </div>
+      </div>
+      <div class="notice">
+        <span class="nicon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 11v6"/><path d="M12 7.6h.01"/></svg></span>
+        <div>التحميل بيتم من صفحة الإصدارات على GitHub، والصفحة دي بتتحدّث لوحدها مع كل إصدار جديد.</div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap fwrap">
+    <span class="sig">By<b>Ahmed</b>Ashry</span>
+    <span>آخر تحديث للصفحة: 31 ديسمبر 2026</span>
+  </div>
+</footer>
+
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="صورة من البرنامج">
+  <button class="x" type="button" aria-label="إغلاق">&times;</button>
+  <img alt="">
+</div>
+<script>
+  (function(){
+    var lb = document.getElementById('lightbox');
+    var im = lb.querySelector('img');
+    Array.prototype.forEach.call(document.querySelectorAll('a.shot'), function(a){
+      a.addEventListener('click', function(e){
+        if (e.metaKey || e.ctrlKey || e.shiftKey || e.button) return;
+        e.preventDefault();
+        im.src = a.getAttribute('href');
+        var t = a.querySelector('img');
+        im.alt = t ? t.alt : '';
+        lb.classList.add('on');
+      });
+    });
+    function close(){ lb.classList.remove('on'); im.removeAttribute('src'); }
+    lb.addEventListener('click', close);
+    document.addEventListener('keydown', function(e){ if (e.key === 'Escape') close(); });
+  })();
+</script>
+</body>
+</html>
